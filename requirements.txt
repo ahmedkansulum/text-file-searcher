@@ -1,3 +1,3 @@
-# Requires:
+# text-file-searcher Requires:
 #   - Python 3.8+ 
-#   - Tkinter (usually included with standard Python installations)
+#   - Tkinter 
